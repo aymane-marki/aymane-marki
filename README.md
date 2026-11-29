@@ -8,6 +8,6 @@ I'm a Full-Stack Web Developer in training at **LionsGeek** who loves building c
 
 ### ⚡ Skills:
 
-* **Frontend:** HTML5, CSS3, Tailwind CSS (v4), Flowbite, JavaScript
+* **Frontend:** HTML5, CSS3, Tailwind CSS (v4)
 * **Programming & Logic:** C++, Algorithms & Data Structures
 * **Tools & Workflow:** Git, GitHub, CLI, VS Code
